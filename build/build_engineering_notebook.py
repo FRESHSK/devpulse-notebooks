@@ -17,7 +17,7 @@ md("""
 
 How profitable are the European engineering-services specialists compared with Capgemini, and how do they hold up when demand slows? This notebook compares **Capgemini, Alten and Assystem** over 2019-2025 and adds **Expleo** in an annex (limited data).
 
-**Why these companies.** Alten is one of the largest European engineering and R&D services groups. Assystem is a smaller, nuclear- and infrastructure-focused engineering group. Capgemini is the bridge with the first notebook: its Engineering and R&D services business (the former Altran) is part of the group, but it does not report that business separately, so the group is shown.
+**Why these companies.** Alten is one of the largest European engineering and R&D services groups. Assystem is a smaller, nuclear- and infrastructure-focused engineering group. Capgemini is the large-group reference: its Engineering and R&D services business (the former Altran) is part of the group, but it does not report that business separately, so the group is shown.
 
 **Data.** Every figure was read by hand from the companies' own full-year results press releases (Alten, Assystem, Capgemini). Each row of the data files carries the link to its source. All amounts are in EUR millions, so no currency conversion is needed.
 
