@@ -94,7 +94,7 @@ md("""
 | Revenue | as reported |
 | Operating margin | operating income / revenue (Capgemini: its IFRS *operating profit*, after other operating items, which is closest to US GAAP operating income; its own, higher "operating margin" is shown separately in the data file) |
 | Net margin | net income (Capgemini: Group share) / revenue |
-| Free cash flow (FCF) | operating cash flow minus capital expenditure on property, equipment and (for Capgemini) intangibles |
+| Free cash flow (FCF) | US companies: operating cash flow minus capital expenditure on property, equipment and software (lease payments are already inside operating cash flow under US GAAP). Capgemini: its own *organic free cash flow*, which under IFRS also deducts lease repayments and adds back net interest, so that it is comparable |
 | FCF conversion | FCF / net income |
 | Net debt / revenue | (borrowings - cash) / revenue. For Capgemini, net debt as defined in its press release. A negative value means net cash. |
 
@@ -112,6 +112,7 @@ us["net_debt"] = us["debt"] - us["cash"]
 a = us[["company", "fiscal_year", "revenue", "operating_income", "net_income",
         "operating_cash_flow", "capex", "net_debt"]].copy()
 a["currency"] = "USD"
+a["fcf"] = a.operating_cash_flow - a.capex   # US GAAP: lease payments are already inside operating cash flow
 
 c = pd.DataFrame({
     "company": "Capgemini",
@@ -123,10 +124,10 @@ c = pd.DataFrame({
     "capex": capgemini.capex_net_eur_m,
     "net_debt": capgemini.net_debt_eur_m,
     "currency": "EUR",
+    "fcf": capgemini.organic_fcf_eur_m,   # IFRS: lease repayments are financing, so use Capgemini's organic FCF (after leases and net interest)
 })
 
 df = pd.concat([a, c], ignore_index=True).sort_values(["company", "fiscal_year"])
-df["fcf"] = df.operating_cash_flow - df.capex
 
 g = df.groupby("company")
 m = pd.DataFrame({
@@ -217,7 +218,7 @@ md("""
 - **Accounting standards differ.** IFRS (Capgemini) and US GAAP (the others) treat some items differently, for example development costs and leases. Margins are close in concept but not identical.
 - **Reported growth includes acquisitions.** Capgemini's jump in 2020-2022 includes the purchase of Altran; Genpact and EPAM also made acquisitions.
 - **Net debt is not defined identically.** The US figures are borrowings minus cash read from the balance sheet; Capgemini's is the figure in its own press release. Where a US company has no tagged debt, it is counted as zero (Accenture has no long-term debt tag; EPAM has none for 2019).
-- **Free cash flow is simplified** as operating cash flow minus capital expenditure. Capgemini's own "organic free cash flow" (also in the data file) additionally deducts lease payments and net interest, so it is lower.
+- **Free cash flow is simplified** for the US companies as operating cash flow minus capital expenditure. For Capgemini the notebook uses its own "organic free cash flow", because under IFRS lease repayments sit in financing and must be deducted for a fair comparison; it also adjusts for net interest, which the US figures do not.
 - **Different fiscal calendars.** Accenture's year ends in August, so its 2025 is not the same twelve months as the others' 2025.
 - **Cross-check done.** The 2025 revenue and operating margin of the four US companies were compared with their own results releases and match; their free cash flow can differ slightly from the companies' own non-GAAP definitions.
 - **Capgemini figures were typed in by hand** from the press releases; each row links to its source and the figures should be re-checked there before reuse.
