@@ -140,7 +140,7 @@ def line_chart(column, title, ylabel, fname, zero_line=False):
     for side in ("top", "right"):
         ax.spines[side].set_visible(False)
     ax.legend(frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.1))
-    fig.text(0.01, -0.02, "Sources: company full-year results press releases (see data files).",
+    fig.text(0.01, -0.02, "Source: company full-year results press releases.",
              fontsize=7, color="#666")
     fig.tight_layout()
     fig.savefig(f"outputs/{fname}", bbox_inches="tight")
