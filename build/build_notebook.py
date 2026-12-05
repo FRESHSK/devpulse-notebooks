@@ -219,6 +219,7 @@ md("""
 - **Net debt is not defined identically.** The US figures are borrowings minus cash read from the balance sheet; Capgemini's is the figure in its own press release. Where a US company has no tagged debt, it is counted as zero (Accenture has no long-term debt tag; EPAM has none for 2019).
 - **Free cash flow is simplified** as operating cash flow minus capital expenditure. Capgemini's own "organic free cash flow" (also in the data file) additionally deducts lease payments and net interest, so it is lower.
 - **Different fiscal calendars.** Accenture's year ends in August, so its 2025 is not the same twelve months as the others' 2025.
+- **Cross-check done.** The 2025 revenue and operating margin of the four US companies were compared with their own results releases and match; their free cash flow can differ slightly from the companies' own non-GAAP definitions.
 - **Capgemini figures were typed in by hand** from the press releases; each row links to its source and the figures should be re-checked there before reuse.
 
 *Educational analysis, not investment advice.*
