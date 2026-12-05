@@ -7,6 +7,7 @@ Reproducible financial-analysis notebooks for the [DevPulse blog](https://blog.a
 | Notebook | What it covers | Open |
 |---|---|---|
 | [`consulting_financials.ipynb`](notebooks/consulting_financials.ipynb) | Capgemini vs Accenture, Cognizant, EPAM and Genpact, 2019-2025: growth, margins, free cash flow, debt | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FRESHSK/devpulse-notebooks/blob/main/notebooks/consulting_financials.ipynb) |
+| [`engineering_rd_financials.ipynb`](notebooks/engineering_rd_financials.ipynb) | Capgemini vs Alten and Assystem (Expleo in an annex), 2019-2025: growth, adjusted and operating margins, free cash flow, debt | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FRESHSK/devpulse-notebooks/blob/main/notebooks/engineering_rd_financials.ipynb) |
 
 ## Data
 

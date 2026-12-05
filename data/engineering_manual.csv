@@ -1,0 +1,15 @@
+company,year,revenue,adj_operating_profit,adj_label,operating_profit,fcf_after_leases,net_debt,notes,source_url,revenue_restated
+Alten,2019,2624.0,260.8,Operating profit on activity,238.2,160.3,-74.9,,https://www.alten.com/wp-content/uploads/2020/02/CP-Annual-results-2019.pdf,
+Alten,2020,2331.9,142.4,Operating profit on activity,119.2,246.8,-195.6,FCF boosted by working-capital release during Covid,https://www.alten.com/wp-content/uploads/2021/02/Press-release-Annual-results-2020.pdf,
+Alten,2021,2925.2,319.9,Operating profit on activity,288.2,158.1,-219.8,,https://www.alten.com/wp-content/uploads/2022/02/CP-resultats-annuels-2021_EN.pdf,
+Alten,2022,3783.1,419.6,Operating profit on activity,592.9,148.7,-418.0,Operating profit includes a 216.3 gain on a divestment,https://www.alten.com/wp-content/uploads/2023/02/ALTEN-PR-2022-Annual-Results.pdf,
+Alten,2023,4068.8,382.8,Operating profit on activity,319.9,146.6,-297.0,Reported FCF; 183.7 excluding an exceptional capital-gains tax payment,https://www.alten.com/wp-content/uploads/2024/02/ALTEN-Annual-results-2023-240-Kb.pdf,
+Alten,2024,4143.3,376.5,Operating profit on activity,277.0,333.2,-275.5,Net cash 275.5 read from the 2025 release (to cross-check with 2024 release),https://www.alten.com/wp-content/uploads/2025/02/ALTEN-Annual-results-2024-304-Kb.pdf,
+Alten,2025,4099.0,346.5,Operating profit on activity,199.6,239.9,-390.2,2025 figures: audit in progress at publication,https://echanges.dila.gouv.fr/OPENDATA/AMF/ECO/2026/02/FCECO081021_20260224.pdf,
+Assystem,2019,497.5,35.2,EBITA,27.3,17.5,51.6,FCF continuing excl. IFRS 16 (cash-flow statement shows 26.2),https://ml-eu.globenewswire.com/Resource/Download/1be60495-8021-489e-ab39-6d0933d44635,
+Assystem,2020,471.7,24.8,EBITA,21.8,58.4,23.8,FCF includes 26.7 from Covid tax deferrals,https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2021/03/FCMKW112725_20210316.pdf,
+Assystem,2021,483.1,32.0,EBITA,31.6,-5.2,64.7,Restated in 2022 release: revenue 445.4 EBITA 30.5 operating profit 30.2 (activities sold to Expleo and MPH),https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2022/03/FCMKW110917_20220315.pdf,445.4
+Assystem,2022,493.5,33.0,EBITA,30.0,26.5,50.9,Continuing operations (IFRS 5),https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2023/03/FCMKW118038_20230314.pdf,
+Assystem,2023,577.5,37.4,EBITA,42.1,20.4,52.2,563.7 revenue and 36.4 EBITA excluding the Pacific business sold in Dec 2023,https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2024/03/FCMKW119006_20240313.pdf,
+Assystem,2024,611.3,40.3,EBITA,24.3,30.0,49.3,FCF excludes research tax credit dispute,https://www.globenewswire.com/news-release/2025/03/18/3044808/0/en/ASSYSTEM-2024-annual-results.html,
+Assystem,2025,656.6,45.0,EBITA,5.4,33.5,59.7,Operating profit after 27.7 share-based payments and 11.9 non-recurring,https://www.globenewswire.com/news-release/2026/03/10/3253165/0/en/ASSYSTEM-2025-Annual-results.html,
