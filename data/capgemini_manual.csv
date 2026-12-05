@@ -1,0 +1,8 @@
+fiscal_year,period_end,revenue_eur_m,operating_margin_eur_m,operating_profit_eur_m,net_profit_group_share_eur_m,organic_fcf_eur_m,operating_cash_flow_eur_m,capex_net_eur_m,net_debt_eur_m,source_url
+2019,2019-12-31,14125,1741,1433,856,1288,1794,219,600,https://investors.capgemini.com/en/publication/fy-2019-results/
+2020,2020-12-31,15848,1879,1502,957,1119,1661,204,4904,https://investors.capgemini.com/en/publication/fy-2020-results/
+2021,2021-12-31,18160,2340,1839,1157,1873,2581,262,3224,https://investors.capgemini.com/en/publication/fy-2021-results/
+2022,2022-12-31,21995,2867,2393,1547,1852,2517,283,2566,https://investors.capgemini.com/en/publication/fy-2022-results/
+2023,2023-12-31,22522,2991,2346,1663,1963,2525,254,2047,https://investors.capgemini.com/en/publication/fy-2023-results/
+2024,2024-12-31,22096,2934,2356,1671,1961,2526,310,2107,https://investors.capgemini.com/en/publication/fy-2024-results/
+2025,2025-12-31,22465,2983,2199,1601,1949,2482,222,5306,https://investors.capgemini.com/en/publication/fy-2025-results/
